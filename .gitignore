@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# pytest
+.pytest_cache/
+
+# 测试运行生成物（报告、日志、缓存）
+reports/
+reports-*/
+allure-report/
+allure-report-*/
+logs/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+
+# 操作系统
+.DS_Store
+Thumbs.db

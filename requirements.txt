@@ -1,0 +1,15 @@
+# Demo API 服务 + 接口自动化测试框架的全部依赖
+# 安装：pip install -r requirements.txt
+
+# 被测 Demo 服务
+Flask>=2.2.5,<4.0.0
+
+# 测试框架
+pytest>=7.0
+requests>=2.28
+allure-pytest>=2.13
+
+# Excel / YAML 数据驱动
+pandas>=1.5
+openpyxl>=3.0
+PyYAML>=6.0
